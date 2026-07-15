@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESCUEGRID Terminal // Quantum Mesh Nodes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Matrix Digital Stream Hardware Background Layer -->
+    <canvas id="matrix-canvas"></canvas>
+    
+    <!-- Cyber CRT Monitor Glitch Layers -->
+    <div class="scanlines"></div>
+
+    <div class="app-container animate-fade-in">
+        <!-- Sidebar Navigation & Node Identification Panel -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <i class="fa-solid fa-satellite-dish logo-icon"></i>
+                <h2 class="glitch-text">RESCUE<span>GRID</span></h2>
+            </div>
+            
+            <div class="status-indicator scanning">
+                <span class="pulse-dot"></span>
+                <span class="status-text text-glow" id="terminal-status">BOOTING PROTOCOL...</span>
+            </div>
+
+            <!-- Conceptual Explainer Box for Judges -->
+            <div class="onboarding-card">
+                <h3><i class="fa-solid fa-circle-info"></i> SYSTEM PROFILE</h3>
+                <p>Decentralized fallback P2P communications layer engineered to operate entirely off-grid following complete global carrier network collapse.</p>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#dashboard" class="nav-item active" onclick="switchTab('dashboard')">
+                    <i class="fa-solid fa-chart-line nav-icon"></i> Core Dashboard
+                </a>
+                <a href="#sos" class="nav-item" onclick="switchTab('sos')">
+                    <i class="fa-solid fa-circle-exclamation nav-icon"></i> SOS Dispatch Center
+                </a>
+                <a href="#feed" class="nav-item" onclick="switchTab('feed')">
+                    <i class="fa-solid fa-bullhorn nav-icon"></i> Decoded Bulletin
+                </a>
+                <a href="#map" class="nav-item" onclick="switchTab('map')">
+                    <i class="fa-solid fa-map-location-dot nav-icon"></i> Mesh Transceivers
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <p class="pulse-text"><i class="fa-solid fa-circle-check"></i> SYSTEM STATUS: SECURE</p>
+                <small>PROTOCOL // ACTIVE-DECENTRALIZED</small>
+            </div>
+        </aside>
+
+        <!-- Main Workspace Window -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="header-title">
+                    <h1 id="page-title">Core Dashboard Panel</h1>
+                    <p class="subtitle">Decentralized P2P Mesh Pipeline Active</p>
+                </div>
+                <div class="quick-stats">
+                    <div class="stat-mini alert-glow">
+                        <span class="label">INTERCEPTED FREQ</span>
+                        <span class="value text-red counter-glow" id="alert-count">0</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- VIEW 1: CORE DASHBOARD ENGINE -->
+            <section id="dashboard-tab" class="tab-content active">
+                <div class="stats-grid">
+                    <div class="stat-card dynamic-glow-red">
+                        <div class="stat-icon bg-red-dim"><i class="fa-solid fa-kit-medical text-red float-animation"></i></div>
+                        <div class="stat-info">
+                            <h3>Medical Critical Alerts</h3>
+                            <p class="stat-number" id="med-count">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card dynamic-glow-orange">
+                        <div class="stat-icon bg-orange-dim"><i class="fa-solid fa-handshake-angle text-orange pulse-icon"></i></div>
+                        <div class="stat-info">
+                            <h3>Resource Deficits</h3>
+                            <p class="stat-number" id="res-count">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card dynamic-glow-blue">
+                        <div class="stat-icon bg-blue-dim"><i class="fa-solid fa-users-viewfinder text-blue spin-slow"></i></div>
+                        <div class="stat-info">
+                            <h3>Tracked Mesh Nodes</h3>
+                            <p class="stat-number" id="safe-count">254</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-split">
+                    <!-- Live Dynamic Intercept Stream -->
+                    <div class="content-card col-large terminal-border">
+                        <div class="card-header">
+                            <h2><i class="fa-solid fa-wave-square alert-flash text-blue"></i> Real-Time Incident Stream</h2>
+                            <span class="badge badge-blue pulse-badge">DATABASE SYNCHRONIZED</span>
+                        </div>
+                        <div class="alert-list" id="live-alert-list">
+                            <p class="empty-state">Scanning frequencies... No packets found.</p>
+                        </div>
+                    </div>
+
+                    <!-- Instant Beacon Injection -->
+                    <div class="content-card col-small terminal-border">
+                        <div class="card-header">
+                            <h2><i class="fa-solid fa-bolt dynamic-pulse"></i> Instant Injection</h2>
+                        </div>
+                        <form id="fast-sos-form">
+                            <div class="form-group">
+                                <label>Grid Vector Zone</label>
+                                <input type="text" id="fast-loc" placeholder="e.g. Sector 4-Omicron" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Vector Critical Level</label>
+                                <select id="fast-type" required>
+                                    <option value="Medical">🚨 MEDICAL EMERGENCY</option>
+                                    <option value="Supplies">📦 LOGISTICS SHORTAGE</option>
+                                    <option value="Rescue">⚡ IMMEDIATE EVACUATION</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-danger btn-block btn-glow-red">
+                                <i class="fa-solid fa-rss"></i> TRANSMIT PACKET
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VIEW 2: SOS BEACON COMPILER -->
+            <section id="sos-tab" class="tab-content">
+                <div class="content-card terminal-border">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-bezier-curve"></i> Broadcast High-Priority Telemetry Payload</h2>
+                    </div>
+                    <form id="detailed-sos-form" class="grid-form">
+                        <div class="form-group col-6">
+                            <label>Node Callsign Identification</label>
+                            <input type="text" id="sos-name" placeholder="e.g., Outpost Charlie-9" required>
+                        </div>
+                        <div class="form-group col-6">
+                            <label>Payload Operational Level</label>
+                            <select id="sos-category" required>
+                                <option value="Medical">Medical Response Urgent</option>
+                                <option value="Supplies">Rations Depleted / Logistics Strain</option>
+                                <option value="Rescue">Structural Compromise / Extraction Required</option>
+                            </select>
+                        </div>
+                        <div class="form-group col-12">
+                            <label>Geospatial Physical Landmarks / Coordinates</label>
+                            <input type="text" id="sos-location" placeholder="e.g., Substation Grid Alpha" required>
+                        </div>
+                        <div class="form-group col-12">
+                            <label>Detailed System Incident Log Payload</label>
+                            <textarea id="sos-details" rows="5" placeholder="Document absolute metrics (survivor headcount, hazard vectors)..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-danger btn-glow-red">
+                            <i class="fa-solid fa-shield-halved"></i> BROADCAST STRATEGIC PAYLOAD
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- VIEW 3: LOCAL BULLETIN BOARD -->
+            <section id="feed-tab" class="tab-content">
+                <div class="dashboard-split">
+                    <div class="content-card col-small terminal-border">
+                        <div class="card-header">
+                            <h2><i class="fa-solid fa-code-branch"></i> Inject Data Logs</h2>
+                        </div>
+                        <form id="bulletin-form">
+                            <div class="form-group">
+                                <label>Operator Encryption Hash</label>
+                                <input type="text" id="bulletin-author" placeholder="e.g., Scout-7" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Data Packet Label</label>
+                                <select id="bulletin-tag" required>
+                                    <option value="info">General Information Intel</option>
+                                    <option value="hazard">🔴 Core Threat / Radiation Hazard</option>
+                                    <option value="supply">🟢 Resource Drop Location</option>
+                                    <option value="shelter">🟣 Verified Safe Infrastructure</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Encrypted Hex/Text Body</label>
+                                <textarea id="bulletin-text" rows="5" placeholder="Enter localized telemetry or tracking reports..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block btn-glow-blue">
+                                <i class="fa-solid fa-circle-nodes"></i> DEPLOY LOG ENTRY
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="content-card col-large terminal-border">
+                        <div class="card-header">
+                            <h2><i class="fa-solid fa-server"></i> Decoded Infrastructure Feed</h2>
+                        </div>
+                        <div class="feed-list" id="bulletin-feed"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VIEW 4: GEOSPATIAL RADAR TRANSCEIVERS -->
+            <section id="map-tab" class="tab-content">
+                <div class="content-card terminal-border">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-network-wired"></i> Mesh Triangulation Radar Matrix</h2>
+                    </div>
+                    
+                    <div class="map-placeholder">
+                        <div class="radar-scanline"></div>
+                        <div class="map-grid-layer"></div>
+                        <div class="map-interactive-container">
+                            <div class="map-marker shelter float-animation" style="top: 20%; left: 15%;" data-title="Infrastructure Node Alpha" data-info="Power Grid Online. Basic medical triage operational. Capacity nominal.">
+                                <i class="fa-solid fa-house-chimney-medical"></i><span class="pulse-ring"></span>
+                            </div>
+                            <div class="map-marker medical float-animation" style="top: 65%; left: 75%;" data-title="Mobile Trauma Hub Delta" data-info="Emergency surgery theater functional. Blood stocks critical.">
+                                <i class="fa-solid fa-truck-medical"></i><span class="pulse-ring"></span>
+                            </div>
+                            <div class="map-marker water float-animation" style="top: 75%; left: 30%;" data-title="Water Extraction Outpost 4" data-info="Subterranean well purifiers clean. Distribution schedule: 0600-1800.">
+                                <i class="fa-solid fa-droplet"></i><span class="pulse-ring"></span>
+                            </div>
+                            <div class="map-marker command float-animation" style="top: 15%; left: 80%;" data-title="Core Radio Command Relay" data-info="Shortwave laser relay tower operational. Routing traffic via regional sub-nodes.">
+                                <i class="fa-solid fa-tower-broadcast"></i><span class="pulse-ring"></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="map-details-box" class="map-details-card hidden terminal-border">
+                        <h4 id="map-zone-title" class="text-blue">Synchronize Satellite Array</h4>
+                        <p id="map-zone-desc">Awaiting coordinate telemetry query... Click any flashing anchor node on the interface array canvas map above.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
